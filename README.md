@@ -25,7 +25,7 @@ GitHub Pages(`main` 브랜치 `/` 루트)로 배포하며, 빌드 도구 없이 
 | `assets/site.js` | 국가 필터 (의존성 없음) |
 | `assets/images/*.jpg` | 에디토리얼 여행 커버 이미지 4종 (hero, japan, thailand, vietnam) |
 | `assets/favicon.svg` | 파비콘 |
-| `config/travelpayouts-slots.json` | 제휴 링크 슬롯 목록과 추후 Travelpayouts 연동 절차 |
+| `config/travelpayouts-slots.json` | 제휴 링크 슬롯 목록과 Travelpayouts 연동 상태·교체 절차 |
 
 ## 디자인 토큰
 
@@ -46,18 +46,18 @@ GitHub Pages(`main` 브랜치 `/` 루트)로 배포하며, 빌드 도구 없이 
 
 ```html
 <a class="btn btn-aff btn-block"
-   href="https://www.agoda.com/"
+   href="https://klook.tpk.lu/vyH8xMTx"
    target="_blank"
-   rel="sponsored nofollow noopener"
-   data-tp-partner="agoda"
-   data-tp-slot="japan-cta-agoda">아고다에서 숙소 찾기 ↗</a>
+   rel="sponsored noopener noreferrer"
+   data-tp-partner="klook"
+   data-tp-slot="index-prep-klook">클룩에서 투어·티켓 보기 ↗</a>
 ```
 
 - `data-tp-partner`: `agoda` · `klook` · `tripcom` · `esim`
 - `data-tp-slot`: 페이지별 · 버튼별 고유 ID (총 16개)
-- 현재는 Travelpayouts 트래킹 ID가 없어 **각 브랜드 공식 홈페이지**로 연결하며, 가짜 트래킹 ID나 깨진 링크는 사용하지 않습니다.
-- 트래킹 링크 교체 위치와 절차는 [`config/travelpayouts-slots.json`](config/travelpayouts-slots.json)에 정리되어 있습니다.
-- Travelpayouts Drive 스크립트를 추가할 자리는 각 HTML의 `</body>` 직전 주석으로 표시해 두었습니다.
+- **적용 현황 (2026-12-26)**: Travelpayouts(marker `830019`, trs `625280`)에서 발급받은 제휴 링크를 **Klook · Airalo(eSIM) 슬롯 8개**에 적용했습니다(`rel="sponsored noopener noreferrer"`). **Agoda · Trip.com 슬롯 8개**는 트래픽 조건(최근 3개월 월 방문자 1,000명 이상) 미충족으로 제휴 승인 전이며, 각 브랜드 공식 홈페이지로 연결됩니다.
+- 슬롯별 상태·링크·subID와 교체 절차는 [`config/travelpayouts-slots.json`](config/travelpayouts-slots.json)에 정리되어 있습니다.
+- 4개 주요 페이지(`index.html`, `posts/*.html`)에는 Travelpayouts Drive 스크립트(`https://tpembars.com/NjI1Mjgw.js?t=625280`)가 설치되어 있습니다.
 
 ## 로컬 미리보기
 
