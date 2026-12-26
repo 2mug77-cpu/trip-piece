@@ -1,0 +1,72 @@
+{
+  "brand": "여행 한 조각 · Trip Piece",
+  "site_url": "https://2mug77-cpu.github.io/trip-piece/",
+  "status": "placeholder_official_homepages",
+  "updated": "2026-12-26",
+  "summary": "아직 Travelpayouts 트래킹 ID가 없어 모든 제휴 CTA 버튼은 각 브랜드의 공식 홈페이지로 연결됩니다. 가짜 트래킹 파라미터는 넣지 않았습니다. Travelpayouts에서 발급받은 링크로 아래 slots의 href만 교체하면 즉시 연동됩니다.",
+  "partner_defaults": {
+    "agoda": {
+      "current_href": "https://www.agoda.com/",
+      "anchor_selector": "a[data-tp-partner=\"agoda\"]",
+      "note": "숙소·리조트. Travelpayouts Agoda 파트너 링크 또는 링크 빌더 결과로 교체."
+    },
+    "klook": {
+      "current_href": "https://www.klook.com/ko/",
+      "anchor_selector": "a[data-tp-partner=\"klook\"]",
+      "note": "투어·입장권·공항철도. Travelpayouts Klook 파트너 링크로 교체."
+    },
+    "tripcom": {
+      "current_href": "https://kr.trip.com/",
+      "anchor_selector": "a[data-tp-partner=\"tripcom\"]",
+      "note": "항공권·호텔. Travelpayouts Trip.com 파트너 링크로 교체."
+    },
+    "esim": {
+      "current_href": "https://www.airalo.com/",
+      "anchor_selector": "a[data-tp-partner=\"esim\"]",
+      "note": "eSIM 데이터. 현재 Airalo 공식 홈페이지로 연결. Travelpayouts Airalo(또는 Klook eSIM) 파트너 링크로 교체."
+    }
+  },
+  "link_attributes": {
+    "target": "_blank",
+    "rel": "sponsored nofollow noopener",
+    "required_data": ["data-tp-partner", "data-tp-slot"],
+    "note": "교체 후에도 target, rel, data-tp-partner, data-tp-slot 속성은 그대로 유지해야 합니다."
+  },
+  "slots": [
+    { "id": "index-prep-agoda", "page": "index.html", "partner": "agoda", "label": "아고다에서 숙소 보기", "current_href": "https://www.agoda.com/" },
+    { "id": "index-prep-klook", "page": "index.html", "partner": "klook", "label": "클룩에서 투어·티켓 보기", "current_href": "https://www.klook.com/ko/" },
+    { "id": "index-prep-tripcom", "page": "index.html", "partner": "tripcom", "label": "트립닷컴에서 항공·호텔 보기", "current_href": "https://kr.trip.com/" },
+    { "id": "index-prep-esim", "page": "index.html", "partner": "esim", "label": "eSIM 요금 보기", "current_href": "https://www.airalo.com/" },
+
+    { "id": "japan-cta-agoda", "page": "posts/japan-guide.html", "partner": "agoda", "label": "아고다에서 숙소 찾기", "current_href": "https://www.agoda.com/" },
+    { "id": "japan-cta-klook", "page": "posts/japan-guide.html", "partner": "klook", "label": "클룩에서 투어·티켓 보기", "current_href": "https://www.klook.com/ko/" },
+    { "id": "japan-cta-tripcom", "page": "posts/japan-guide.html", "partner": "tripcom", "label": "트립닷컴에서 항공·호텔 보기", "current_href": "https://kr.trip.com/" },
+    { "id": "japan-cta-esim", "page": "posts/japan-guide.html", "partner": "esim", "label": "eSIM 요금 보기", "current_href": "https://www.airalo.com/" },
+
+    { "id": "thailand-cta-agoda", "page": "posts/thailand-guide.html", "partner": "agoda", "label": "아고다에서 숙소 찾기", "current_href": "https://www.agoda.com/" },
+    { "id": "thailand-cta-klook", "page": "posts/thailand-guide.html", "partner": "klook", "label": "클룩에서 투어·티켓 보기", "current_href": "https://www.klook.com/ko/" },
+    { "id": "thailand-cta-tripcom", "page": "posts/thailand-guide.html", "partner": "tripcom", "label": "트립닷컴에서 항공·호텔 보기", "current_href": "https://kr.trip.com/" },
+    { "id": "thailand-cta-esim", "page": "posts/thailand-guide.html", "partner": "esim", "label": "eSIM 요금 보기", "current_href": "https://www.airalo.com/" },
+
+    { "id": "vietnam-cta-agoda", "page": "posts/vietnam-guide.html", "partner": "agoda", "label": "아고다에서 숙소·리조트 찾기", "current_href": "https://www.agoda.com/" },
+    { "id": "vietnam-cta-klook", "page": "posts/vietnam-guide.html", "partner": "klook", "label": "클룩에서 투어·입장권 보기", "current_href": "https://www.klook.com/ko/" },
+    { "id": "vietnam-cta-tripcom", "page": "posts/vietnam-guide.html", "partner": "tripcom", "label": "트립닷컴에서 항공·호텔 보기", "current_href": "https://kr.trip.com/" },
+    { "id": "vietnam-cta-esim", "page": "posts/vietnam-guide.html", "partner": "esim", "label": "eSIM 요금 보기", "current_href": "https://www.airalo.com/" }
+  ],
+  "how_to_replace": [
+    "1) Travelpayouts 가입 후 Agoda · Klook · Trip.com · Airalo(또는 eSIM) 프로그램에 승인을 받습니다.",
+    "2) 대시보드의 Link Builder로 캠페인/서브ID(예: trip-piece-japan-agoda)를 붙인 링크를 발급받습니다.",
+    "3) 각 페이지에서 교체할 버튼은 data-tp-slot 속성으로 찾을 수 있습니다. 예: grep -n 'data-tp-slot=\"japan-cta-agoda\"' posts/japan-guide.html",
+    "4) 해당 <a> 태그의 href 값만 발급받은 링크로 바꿉니다. target=\"_blank\" rel=\"sponsored nofollow noopener\" 와 data-tp-* 속성은 유지합니다.",
+    "5) 이 파일의 status를 'live'로, 각 slot의 current_href를 새 링크로 갱신하고 updated 날짜를 바꿉니다.",
+    "6) disclosure.html의 '현재 적용 상태' 문단을 실제 적용 상태에 맞게 고치고, 각 글 하단 제휴 고지 문구는 그대로 둡니다.",
+    "7) 커밋·푸시 후 배포된 페이지에서 버튼을 눌러 리다이렉트가 정상인지 확인합니다."
+  ],
+  "drive_script_placeholder": "Travelpayouts Drive 스크립트를 쓰는 경우, 각 HTML의 </body> 직전에 있는 'Travelpayouts: 연동 스크립트 추가 위치' 주석 아래에 발급받은 <script> 태그를 넣습니다. 스크립트를 쓰더라도 3~4번의 href 교체와 rel 속성 유지는 그대로 권장합니다.",
+  "verification": [
+    "grep -c 'data-tp-partner' index.html posts/*.html  →  페이지마다 4개",
+    "grep -o 'data-tp-slot=\"[^\"]*\"' index.html posts/*.html | sort | uniq -d  →  중복 슬롯 ID 0건",
+    "배포 후 브라우저에서 각 버튼이 https 로 열리는지, 리다이렉트 체인이 정상인지 확인"
+  ],
+  "caution": "트래킹 ID·제휴 링크는 비밀값이 아니지만, 개인 이메일이나 계정 정보가 링크·스크립트에 섞이지 않도록 주의하세요. 이 저장소는 공개 저장소입니다."
+}
