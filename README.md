@@ -16,6 +16,7 @@ GitHub Pages(`main` 브랜치 `/` 루트)로 배포하며, 빌드 도구 없이 
 | `posts/japan-guide.html` | 도쿄·오사카·교토 3박 4일 숙소 지역 비교 & 첫 여행 준비 체크리스트 |
 | `posts/thailand-guide.html` | 방콕·치앙마이 4박 5일 숙소 동네 가이드 & 공항 이동·투어 정리 |
 | `posts/vietnam-guide.html` | 다낭·나트랑·푸꾸옥 3박 4일 비교 — 누구에게 어디가 맞을까? |
+| `links.html` | 인스타그램 프로필용 링크 모음 — 다낭 숙소 비교 가이드, 여행 준비물(쿠팡 파트너스), 국가별 여행 가이드 바로가기 |
 | `about.html` | 블로그 소개와 편집 기준 |
 | `disclosure.html` | 제휴 마케팅 고지 (한국어 + English Disclosure) |
 | `privacy.html` | 개인정보처리방침 (한국어 + English Summary) |
